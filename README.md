@@ -4,10 +4,10 @@ Recond programming language, written in C. Interpreted, Compilated to assembly, 
 
 # Library
 
-`./include/record.h` - common data, like types, exit codes, macros
-`./include/record/operation.h` - operation data
-`./include/record/runtime.h` - runtime functions
+- `./include/record.h` - common data, like types, exit codes, macros
+- `./include/record/operation.h` - operation data
+- `./include/record/runtime.h` - runtime functions
 
 # Credits
 
-[`stalker57241`](https://github.com/stalker57241)
+- [`stalker57241`](https://github.com/stalker57241)
