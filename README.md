@@ -10,4 +10,4 @@ Recond programming language, written in C. Interpreted, Compilated to assembly, 
 
 # Credits
 
-`stalker57241`
+[`stalker57241`](https://github.com/stalker57241)
